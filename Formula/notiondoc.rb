@@ -1,8 +1,8 @@
 class Notiondoc < Formula
   desc "Synchronize local Markdown/Text/JSON/Excel/PDF files to Notion pages"
   homepage "https://github.com/vincentlauriat/NotionDoc"
-  url "https://github.com/vincentlauriat/NotionDoc/archive/refs/tags/v1.1.3.tar.gz"
-  sha256 "7515bf959b73b956ceb967351c7e299cbb3668a53d35f9c770eb72e00d93ced6"
+  url "https://github.com/vincentlauriat/NotionDoc/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "ffd98a33e4fa81bd3adbdf0ba9d67172b09d1ede4449a8f580c77207f5b107b9"
   license "MIT"
 
   depends_on "node"
